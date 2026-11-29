@@ -16,11 +16,11 @@ Federal Tax Authority United Arab Emirates
 الأدلة الإرشادية، التوضيحات العامة والمراجع الأخرى
 منصة إمارات تاكس متاحة الآن
 استرداد ضريبة القيمة المضافة عن بناء مساكن جديدة من قبل مواطني الدولة
-استرداد ضريبة القيمة المضافة عن بناء مساكن جديدة من قبل مواطني الدولة
 الأسئلة الشائعة
 أخبار الضرائب
 الضرائب
 تقديم الإقرار الضريبي والدفع
+تسجيل ضريبة القيمة المضافة
 روابط أخرى
 اضغط لحاسبة ضريبة القيمة المضافة
 اضغط لحاسبة ضريبة القيمة المضافة
@@ -181,6 +181,13 @@ Title of the event gallery
 انستجرام
 الفيسبوك
 يوتيوب
+نوفمبر 29, 2026
+تدعو الهيئة الاتحادية للضرائب مجموعات الشركات متعددة الجنسيات المشمولة بنطاق قواعد الركيزة الثانية إلى المبادرة باستكمال إجراءات التسجيل في الضريبة التكميلية في موعد أقصاه 30 نوفمبر 2026.
+بادر بإتمام التسجيل عبر منصة إمارات تاكس.
+#الهيئة_الاتحادية_للضرائب #الإمارات
+The Federal Tax Authority calls on all in-scope multinational enterprise (MNE) groups to complete their Pillar Two Top-up Tax registration no later than 30 November 2026.
+Ensure your registration is completed on time through EmaraTax.
+#Federal_Tax_Authority #UAE #FTA
 نوفمبر 28, 2026
 نظّمت وزارة الاقتصاد والسياحة، بالتعاون مع اللجنة الرياضية في الهيئة الاتحادية للضرائب، مباراة في الكرة الطائرة الشاطئية، ضمن فعاليات تحدّي دبي للياقة 30×30، بمشاركة معالي عبدالله بن طوق المري وسعادة جمعة محمد الكيت من وزارة الاقتصاد والسياحة، وسعادة عبدالعزيز الملا من الهيئة الاتحادية للضرائب.
 وجمعت المباراة موظفي الجهتين في أجواء رياضية مفعمة بالحماس والتفاعل، سادتها روح التعاون والمنافسة الودية، بما يشجّع على ممارسة النشاط البدني وجعله جزءاً من نمط الحياة اليومية.
@@ -243,13 +250,4 @@ tax.gov.ae
 #الهيئة_الاتحادية_للضرائب #الإمارات #شهر_الإمارات_للابتكار
 As part of its participation in UAE Innovation Month 2026, the Federal Tax Authority organised the “Agentic Tax Hackathon”, bringing together 100 specialists, experts, entrepreneurs and students to develop innovative tax solutions that harness agentic AI to enhance tax compliance, improve the taxpayer experience, and deliver more efficient and proactive services, contributing to the future readiness of the UAE’s tax system.
 #Federal_Tax_Authority #UAE
-نوفمبر 25, 2026
-هل يتعين إصدار فاتورة ضريبية عن التوريدات التي تتم من خلال أجهزة البيع؟
-تعرّف على أبرز أحكام توجيه المعاملات الضريبية رقم (8) لسنة 2026، بشأن المعاملة الضريبية لأجهزة البيع، ومتطلبات الاحتفاظ بالسجلات وتحديد تاريخ تحصيل المقابل.
-للمزيد من المعلومات، يُرجى زيارة tax.gov.ae
-#الهيئة_الاتحادية_للضرائب #الإمارات
-Are Tax Invoices required for supplies made through Vending Machines?
-Explore the key provisions of Directive on Tax Transactions No. 8 of 2026, outlining the VAT treatment of Vending Machines, record-keeping requirements, and the determination of the date of collection.
-For more information, visit tax.gov.ae
-#FTA #Federal_Tax_Authority #UAE
 AI -Search

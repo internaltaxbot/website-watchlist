@@ -16,11 +16,11 @@ Federal Tax Authority United Arab Emirates
 الأدلة الإرشادية، التوضيحات العامة والمراجع الأخرى
 منصة إمارات تاكس متاحة الآن
 استرداد ضريبة القيمة المضافة عن بناء مساكن جديدة من قبل مواطني الدولة
-استرداد ضريبة القيمة المضافة عن بناء مساكن جديدة من قبل مواطني الدولة
 الأسئلة الشائعة
 أخبار الضرائب
 الضرائب
 تقديم الإقرار الضريبي والدفع
+الاسئلة المتكررة
 روابط أخرى
 اضغط لحاسبة ضريبة القيمة المضافة
 اضغط لحاسبة ضريبة القيمة المضافة
@@ -97,20 +97,20 @@ Gold Star Rating
 حصلت هيئة الضرائب الاتحادية على جائزة التقييم بـ 4 نجوم بواسطة نظام النجوم العالمي للخدمات.
 تعلم المزيد
 استرد ضريبة القيمة المضافة عن بناء مسكنك الجديد بكل سهولة عبر تطبيق مسكن
-<span style="color: #ffffff;">استرد ضريبة القيمة المضافة عن بناء مسكنك الجديد بكل سهولة عبر تطبيق مسكن</span></h4>" aria-labelledby="banner_apply.for.vat.refund.for.building.a.new.residence.through.the.maskan.app. ctrlContentArea_ctrlHomeAnimatedBanners2_rptBanners_hlink_1"> اقرأ المزيد
+<span style="color: #ffffff;">استرد ضريبة القيمة المضافة عن بناء مسكنك الجديد بكل سهولة عبر تطبيق مسكن</span></h4>" aria-labelledby="banner_apply.for.vat.refund.for.building.a.new.residence.through.the.maskan.app. ctrlContentArea_ctrlHomeAnimatedBanners2_rptBanners_hlink_0"> اقرأ المزيد
 أبرز التغييرات في السعر الانتقائي لمنتجات التبغ والسوائل المستخدمة
 في أجهزة وأدوات التدخين الإلكترونية
-أبرز التغييرات في السعر الانتقائي لمنتجات التبغ والسوائل المستخدمة </h4>" aria-labelledby="banner_key.changes.to.the.excise.price.of.tobacco.products ctrlContentArea_ctrlHomeAnimatedBanners2_rptBanners_hlink_2"> اقرأ المزيد
+أبرز التغييرات في السعر الانتقائي لمنتجات التبغ والسوائل المستخدمة </h4>" aria-labelledby="banner_key.changes.to.the.excise.price.of.tobacco.products ctrlContentArea_ctrlHomeAnimatedBanners2_rptBanners_hlink_1"> اقرأ المزيد
 استعد لتطبيق نظام الفوترة الإلكترونية في دولة الإمارات
-<span style="color: #ffffff;"> استعد لتطبيق نظام الفوترة الإلكترونية في دولة الإمارات </span></h4>" aria-labelledby="banner_e.invoicing ctrlContentArea_ctrlHomeAnimatedBanners2_rptBanners_hlink_3"> اقرأ المزيد
+<span style="color: #ffffff;"> استعد لتطبيق نظام الفوترة الإلكترونية في دولة الإمارات </span></h4>" aria-labelledby="banner_e.invoicing ctrlContentArea_ctrlHomeAnimatedBanners2_rptBanners_hlink_2"> اقرأ المزيد
 آخر الأخبار
+الإمارات تنضم إلى منتدى الإدارة الضريبية لمنظمة التعاون الاقتصادي والتنمية
+"الاتحادية للضرائب" تؤكد نجاح مشاركتها في "جيتكس جلوبال 2026"
 "الاتحادية للضرائب" تستعرض إنجازات تحسين خدماتها خلال اللقاء الرابع للمرحلة الثالثة لتصفير البيروقراطية
 تعزيز التعاون بين "الاتحادية للضرائب" و"شرطة دبي" لترسيخ بيئة مُشجِّعة على الامتثال الضريبي وفقًا لأفضل معايير الحوكمة والشفافية
 الاتحادية للضرائب تحصل على شهادة الاعتماد العالمي للجاهزية والرشاقة المؤسسية
 "الاتحادية للضرائب" تعلن نتائج احصائيات ضريبة الشركات والقيمة المضافة والانتقائية ومعدلات الامتثال الضريبي
 استعراض رحلة تطوير خدمة استرداد الضريبة للمواطنين عن بناء مساكنهم الجديدة كنموذج لبرنامج تصفير البيروقراطية
-"الاتحادية للضرائب" تستعرض تجربتها للتوسع في الأنظمة الضريبية الذكية خلال منتدى الإدارات الضريبية لمبادرة "الحزام والطريق"
-"الاتحادية للضرائب" تدعو الخاضعين لنظام الفوترة الإلكترونية للالتزام بالمواعيد القانونية المُحدَّدة تجنبًا للتعرُّض للغرامات الإدارية
 الخدمات الأكثر إستخداماً
 إظهار الكل
 استرداد ضريبة القيمة المضافة لمواطني الدولة عن بناء المساكن ...
@@ -145,17 +145,11 @@ Gold Star Rating
 اخبارنا
 إظهار الكل
 أخبار الضرائب
-"الاتحادية للضرائب" تستعرض إنجازات تحسين خدماتها خلال اللقاء الرابع للمرحلة الثالثة لتصفير البيروقراطية
-ديسمبر 01, 2026
+الإمارات تنضم إلى منتدى الإدارة الضريبية لمنظمة التعاون الاقتصادي والتنمية
+ديسمبر 13, 2026
 أخبار الضرائب
-تعزيز التعاون بين "الاتحادية للضرائب" و"شرطة دبي" لترسيخ بيئة مُشجِّعة ...
-نوفمبر 22, 2026
-أخبار الضرائب
-الاتحادية للضرائب تحصل على شهادة الاعتماد العالمي للجاهزية والرشاقة ال ...
-نوفمبر 16, 2026
-أخبار الضرائب
-"الاتحادية للضرائب" تعلن نتائج احصائيات ضريبة الشركات والقيمة المضافة ...
-نوفمبر 11, 2026
+"الاتحادية للضرائب" تؤكد نجاح مشاركتها في "جيتكس جلوبال 2026"
+ديسمبر 11, 2026
 أخبار الضرائب
 "الاتحادية للضرائب" تستعرض إنجازات تحسين خدماتها خلال اللقاء الرابع لل ...
 ديسمبر 01, 2026
@@ -163,11 +157,17 @@ Gold Star Rating
 تعزيز التعاون بين "الاتحادية للضرائب" و"شرطة دبي" لترسيخ بيئة مُشجِّعة ...
 نوفمبر 22, 2026
 أخبار الضرائب
-الاتحادية للضرائب تحصل على شهادة الاعتماد العالمي للجاهزية والرشاقة ال ...
-نوفمبر 16, 2026
+الإمارات تنضم إلى منتدى الإدارة الضريبية لمنظمة التعاون الاقتصادي والت ...
+ديسمبر 13, 2026
 أخبار الضرائب
-"الاتحادية للضرائب" تعلن نتائج احصائيات ضريبة الشركات والقيمة المضافة ...
-نوفمبر 11, 2026
+"الاتحادية للضرائب" تؤكد نجاح مشاركتها في "جيتكس جلوبال 2026"
+ديسمبر 11, 2026
+أخبار الضرائب
+"الاتحادية للضرائب" تستعرض إنجازات تحسين خدماتها خلال اللقاء الرابع لل ...
+ديسمبر 01, 2026
+أخبار الضرائب
+تعزيز التعاون بين "الاتحادية للضرائب" و"شرطة دبي" لترسيخ بيئة مُشجِّعة ...
+نوفمبر 22, 2026
 المركز الاعلامي
 إظهار الكل
 المركز الاعلامي
@@ -176,6 +176,37 @@ Title of the event gallery
 انستجرام
 الفيسبوك
 يوتيوب
+ديسمبر 14, 2026
+تعرّف على آلية تحديد الفترة الضريبية الأولى للشركات المؤسسة حديثاً بموجب قانون ضريبة الشركات، وفقاً لسنتها المالية الأولى.
+للمزيد من المعلومات، يرجى زيارة:
+tax.gov.ae
+#ضريبة_الشركات #الهيئة_الاتحادية_للضرائب
+Learn how the first Tax Period of newly incorporated companies is determined under the Corporate Tax Law, based on their first Financial Year.
+For more information, please visit:
+tax.gov.ae
+#Corporate_Tax #FTA #Federal_Tax_Authority
+ديسمبر 14, 2026
+تُسهم آراء المتعاملين وملاحظاتهم في دعم جهود التحسين المستمر للخدمات الحكومية. شارك في تقييم الخدمات، وساهم في تطوير إجراءات أكثر مرونة وسهولة، بما يعزز جودة تجربة المتعاملين ويدعم تحقيق أهداف تصفير البيروقراطية.
+#الهيئة_الاتحادية_للضرائب #تصفير_البيروقراطية
+Customer feedback and insights support the continuous improvement of government services. Take part in evaluating services and contribute to developing simpler and more flexible procedures, enhancing the customer experience and advancing the objectives of Zero Bureaucracy.
+#Federal_Tax_Authority #ZeroBureaucracy
+ديسمبر 14, 2026
+تعرّفوا على إطار عمل نظام الفوترة الإلكترونية في دولة الإمارات، الذي يعتمد على معايير دولية لتسهيل تبادل الفواتير الإلكترونية وتعزيز كفاءة المعاملات.
+للمزيد من المعلومات، قم بزيارة www.tax.gov.ae
+#الهيئة_الاتحادية_للضرائب #ضرائب_الإمارات
+Discover the UAE E-Invoicing Framework, which leverages international standards to facilitate electronic invoice exchange and enhance transaction efficiency.
+For more details, visit: www.tax.gov.ae
+#Federal_Tax_Authority #UAETAXES #E_Invoicing
+ديسمبر 14, 2026
+تعزز دولة الإمارات حضورها وتأثيرها في ترسيخ مستقبل الإدارة الضريبية عالمياً بكونها ثاني دولة عربية تنضم إلى منتدى الإدارة الضريبية لمنظمة التعاون الاقتصادي والتنمية. وأُعلن عن انضمام الدولة بصفة “عضو مشارك” خلال اجتماعات الدورة الـ19 للمنتدى في مدينة فورتاليزا البرازيلية.
+ويجسّد هذا الانضمام الثقة الدولية في تجربة دولة الإمارات المتطورة في تطوير المنظومة الضريبية ويفتح آفاقاً أوسع لتبادل المعرفة والخبرات الضريبية عالمياً.
+وأكد سعادة عبدالعزيز محمد الملا، مدير عام الهيئة الاتحادية للضرائب ورئيس وفد الدولة، أن هذه العضوية تعزّز دور الإمارات في صياغة مستقبل الإدارة الضريبية الرقمية، من خلال تبادل الخبرات والتعاون مع الإدارات الضريبية حول العالم.
+#الهيئة_الاتحادية_للضرائب #الإمارات
+As the second Arab country to join the OECD Forum on Tax Administration, the UAE is strengthening its global presence and influence in shaping the future of tax administration. The UAE’s admission as an Associate Member was announced during the Forum’s 19th Plenary Meeting in Fortaleza, Brazil.
+This milest ...
+ديسمبر 14, 2026
+Stay updated on the latest updates in tax procedures, services, and legislation, and gain insights directly from Federal Tax Authority experts through the link in the bio.
+#Federal_Tax_Authority #FTA #Tax_Updates
 ديسمبر 12, 2026
 زار سعادة عبدالعزيز محمد الملا، مدير عام الهيئة الاتحادية للضرائب، منصة الهيئة في معرض جيتكس جلوبال 2026، للاطلاع على سير العمل في مشاريع الهيئة والتقدم المحرز في تنفيذها.
 #الهيئة_الاتحادية_للضرائب #جيتكس_جلوبال_2026 #جيتكس
@@ -200,31 +231,4 @@ Watch the final-day highlights.
 #الهيئة_الاتحادية_للضرائب #جيتكس_جلوبال_2026 #جيتكس
 H.E. Abdulaziz Mohammed Al Mulla, Director General of the Federal Tax Authority, visited the Authority’s platform at GITEX GLOBAL 2026 to review the progress and implementation of its projects.
 #FederalTaxAuthority #GITEXGLOBAL2026 #GITEX
-ديسمبر 11, 2026
-تعرّف زوار معرض جيتكس جلوبال 2026 على المشاريع الذكية التي أطلقتها الهيئة، واستكشفوا دورها في تطوير الخدمات الضريبية والارتقاء بكفاءتها. كما شاركوا في مجموعة من الأنشطة التفاعلية التي اختبرت معلوماتهم الضريبية وأثرت معارفهم.
-#الهيئة_الاتحادية_للضرائب #جيتكس_جلوبال_2026 #جيتكس
-Visitors at GITEX GLOBAL 2026 explored FTA’s smart projects and their applications in enhancing tax services, alongside interactive activities that tested their taxation knowledge.
-#FederalTaxAuthority #GITEXGLOBAL2026 #GITEX
-ديسمبر 11, 2026
-كرّمت هيئة تنظيم الاتصالات والحكومة الرقمية الهيئة الاتحادية للضرائب خلال معرض جيتكس جلوبال 2026، تقديراً لمشاركتها في منصة الحكومة الرقمية، إلى جانب عدد من الجهات الحكومية الأخرى. ويأتي هذا التكريم تقديراً لدور الهيئة في دعم مسيرة التحوّل الرقمي في دولة الإمارات، من خلال استعراض مشاريع توظّف تقنيات الذكاء الاصطناعي ووكلاء الذكاء الاصطناعي لتطوير الخدمات الحكومية والارتقاء بكفاءتها.
-#الهيئة_الاتحادية_للضرائب #جيتكس_جلوبال_2026 #جيتكس
-The Telecommunications and Digital Government Regulatory Authority (TDRA) honoured the Federal Tax Authority during GITEX GLOBAL 2026, recognising its participation in the Digital Government Platform alongside other government entities. The recognition reflects FTA’s contribution to the UAE’s digital transformation efforts, including its presentation of projects enhanced by AI and agentic AI to advance government services.
-#FederalTaxAuthority #GITEXGLOBAL2026 #GITEX
-ديسمبر 11, 2026
-خلال زيارته لمنصة الهيئة الاتحادية للضرائب في معرض جيتكس جلوبال 2026، اطّلع سعادة خالد علي البستاني، المدير العام السابق للهيئة الاتحادية للضرائب، على جهود الهيئة في توظيف الذكاء الاصطناعي ووكلاء الذكاء الاصطناعي للارتقاء بكفاءة الإجراءات الضريبية.
-#الهيئة_الاتحادية_للضرائب #جيتكس_جلوبال_2026 #جيتكس
-FTA’s application of AI and agentic AI to modernise tax-related procedures was among the highlights of the visit by H.E. Khalid Ali Al Bustani, former Director General of the Federal Tax Authority, to the FTA's platform at GITEX GLOBAL 2026.
-#FederalTaxAuthority #GITEXGLOBAL2026 #GITEX #FTA
-ديسمبر 11, 2026
-على هامش فعاليات معرض جيتكس جلوبال 2026، كرّم معالي عبدالرحمن صالح آل صالح،المدير العام بالإنابة لديوان صاحب السمو حاكم دبي والمدير العام لدائرة المالية في حكومة دبي، الهيئة الاتحادية للضرائب، بحضور سعادة عبدالعزيز محمد الملا، مدير عام الهيئة الاتحادية للضرائب، وذلك خلال حفل تكريم شركاء استراتيجية دبي اللانقدية، تقديراً لجهود الهيئة في تيسير إجراءات الاسترداد اللانقدي لضريبة القيمة المضافة، والارتقاء بتجربة المتعاملين، وإسهاماتها في دعم نجاح الاستراتيجية وتعزيز ثقافة التعاملات اللانقدية.
-#الهيئة_الاتحادية_للضرائب #جيتكس_جلوبال_2026 #جيتكس
-On the sidelines of GITEX GLOBAL 2026, H.E. Abdulrahman Saleh Al Saleh, Acting Director General of the Court of His Highness the Ruler of Dubai, and Director General of the Department of Finance, Government of Dubai, honoured the Federal Tax Authority, in the presence of H.E. Abdulaziz Mohammed Al Mulla, FTA’s Director General, during the Dubai Cashless Strategy Partners Recognition Ceremony.
-The recognition highlighted FTA’s efforts to facilitate ...
-ديسمبر 10, 2026
-واصلت الهيئة الاتحادية للضرائب، خلال اليوم الثالث من معرض جيتكس، استعراض جهودها في توظيف تقنيات الذكاء الاصطناعي ضمن عملياتها الداخلية بهدف تسريع عمليات المراجعة ورفع كفاءة تقديم الخدمات، بما يسهم في الارتقاء بتجربة دافعي الضرائب
-زورونا في جناح هيئة تنظيم الاتصالات والحكومة الرقمي، منصة H25-C20
-#الهيئة_الاتحادية_للضرائب #جيتكس_جلوبال_2026 #جيتكس
-Day three of GITEX highlighted FTA’s integration of AI into its internal processes to expedite reviews and improve service efficiency, ultimately enhancing the taxpayer experience.
-Visit us at the TDRA Pavilion, H25-C20.
-#FederalTaxAuthority #GITEXGLOBAL2026 #GITEX #FTA
 AI -Search

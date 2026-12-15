@@ -16,11 +16,11 @@ Federal Tax Authority United Arab Emirates
 الأدلة الإرشادية، التوضيحات العامة والمراجع الأخرى
 منصة إمارات تاكس متاحة الآن
 استرداد ضريبة القيمة المضافة عن بناء مساكن جديدة من قبل مواطني الدولة
+استرداد ضريبة القيمة المضافة عن بناء مساكن جديدة من قبل مواطني الدولة
 الأسئلة الشائعة
 أخبار الضرائب
 الضرائب
 تقديم الإقرار الضريبي والدفع
-الاسئلة المتكررة
 روابط أخرى
 اضغط لحاسبة ضريبة القيمة المضافة
 اضغط لحاسبة ضريبة القيمة المضافة
@@ -46,8 +46,6 @@ Final Confirmation msggg
 Close modal
 إخطارات هامة
 إظهار الكل
-15-12-2026
-الموعد النهائي لتقديم إقرارات الضريبة الانتقائية
 28-12-2026
 الموعد النهائي لتقديم إقرارات ضريبة القيمة المضافة
 إشعارات الطوارئ
@@ -176,6 +174,13 @@ Title of the event gallery
 انستجرام
 الفيسبوك
 يوتيوب
+ديسمبر 15, 2026
+صوتك يسهم في تطوير الخدمات الحكومية.
+من خلال منصة تواصل 171، يمكنك مشاركة استفساراتك ومقترحاتك وملاحظاتك وشكاواك، ومتابعة حالة طلبك، بما يسهم في تعزيز جودة الخدمات وتجربة المتعاملين.
+#الهيئة_الاتحادية_للضرائب #الإمارات
+Your voice contributes to improving government services.
+Through Tawasul 171, you can submit enquiries, suggestions, feedback and complaints, and follow up on the status of your request, supporting the continuous improvement of service quality and customer experience.
+#Federal_Tax_Authority #UAE
 ديسمبر 14, 2026
 تعرّف على آلية تحديد الفترة الضريبية الأولى للشركات المؤسسة حديثاً بموجب قانون ضريبة الشركات، وفقاً لسنتها المالية الأولى.
 للمزيد من المعلومات، يرجى زيارة:
@@ -226,9 +231,4 @@ Explore the November 2026 edition of “Tax Matters” and discover highlights o
 FTA successfully concludes its participation at GITEX GLOBAL 2026, showcasing AI-powered projects alongside new digital services, interactive activities, and experiences that highlight the Authority’s journey in adopting advanced technologies.
 Watch the final-day highlights.
 #FederalTaxAuthority #GITEXGLOBAL2026 #gitex
-ديسمبر 11, 2026
-زار سعادة عبدالعزيز محمد الملا، مدير عام الهيئة الاتحادية للضرائب، منصة الهيئة في معرض جيتكس جلوبال 2026، للاطلاع على سير عمل مشاريع الهيئة والتقدم المحرز في تنفيذها.
-#الهيئة_الاتحادية_للضرائب #جيتكس_جلوبال_2026 #جيتكس
-H.E. Abdulaziz Mohammed Al Mulla, Director General of the Federal Tax Authority, visited the Authority’s platform at GITEX GLOBAL 2026 to review the progress and implementation of its projects.
-#FederalTaxAuthority #GITEXGLOBAL2026 #GITEX
 AI -Search

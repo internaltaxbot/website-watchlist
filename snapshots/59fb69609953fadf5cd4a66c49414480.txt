@@ -63,6 +63,7 @@ Close modal
 التحقق من رقم التسجيل/التعريف الضريبي
 رقم التسجيل الضريبي
 رقم التعريف الضريبي
+البحث عن رقم التعريف الضريبي بالاسم القانوني
 الرجاء إدخال قيمة طولها 15 حرفًا
 الصفحة غير صالحة. الرمز الذي أدخلته غير صالح.
 أدخل الرمز كما هو مبين في الصورة
@@ -70,6 +71,8 @@ Close modal
 الرجاء إدخال قيمة طولها 10 حرفًا
 الصفحة غير صالحة. الرمز الذي أدخلته غير صالح.
 أدخل الرمز كما هو مبين في الصورة
+للبحث عن رقم التعريف الضريبي بالاسم القانوني، سيتم تحويلك إلى صفحة البحث . هل ترغب في المتابعة؟
+متابعة
 Close modal
 TRN/TIN verification result
 Close modal
@@ -128,18 +131,18 @@ Gold Star Rating
 التسجيل للضريبة الانتقائية
 عرض التفاصيل
 إضافات جديدة
-الكيانات الحكومية - دليل الضريبة التكميلية - TTGGLE1
-الكيانات الحكومية - دليل الضريبة التكميلية - TTGGLE1
-(580 KB)
+قرار وزاري رقم (256) لسنة 2026 بشأن الحد المالي والضوابط المتعلقة بمنع استرداد ضريبة المدخلات في حال تم سداد أو قصد سداد ...
+قرار وزاري رقم (256) لسنة 2026 بشأن الحد المالي والضوابط المتعلقة بمنع استرداد ضريبة المدخلات في حال تم سداد أو قصد سداد المقابل نقداً
+(496 KB)
 تحميل الملف
+(580 KB)
+الكيانات الحكومية - دليل الضريبة التكميلية - TTGGLE1
 (596 KB)
 شرط استمرارية حصص الملكية لنقل الخسائر الضريبية بموجب ا ...
 (554 KB)
 شرط حصص الملكية لنقل الخسائر الضريبية بموجب الفقرة (ج) ...
 (493 KB)
 قرار الهيئة الاتحادية للضرائب رقم (17) لسنة 2026 في شأن ...
-(492 KB)
-قرار الهيئة رقم (4) لسنة 2026 في شأن قواعد ومتطلبات ال ...
 هل أنت بحاجة لاستشارة ضريبية؟ بإمكانك التواصل مع وكلاء الضرائب المسجّلين لدينا
 <span style="font-size: 16px;">بإمكانك التواصل مع وكلاء الضرائب المسجّلين لدينا</span>">اقرأ المزيد
 اخبارنا
@@ -176,6 +179,27 @@ Title of the event gallery
 انستجرام
 الفيسبوك
 يوتيوب
+ديسمبر 23, 2026
+قبل تقديم طلب التسجيل في ضريبة القيمة المضافة، تأكد من فهم الشروط والأحكام والالتزامات المرتبطة بالتسجيل، والحرص على تقديم بيانات دقيقة ضمن المهل المحددة.
+للمزيد من المعلومات، يرجى زيارة: www.tax.gov.ae
+#الهيئة_الاتحادية_للضرائب #ضرائب_الإمارات #خدماتي_رقمية
+Before applying for VAT Registration, make sure you understand the applicable terms, conditions, and registration obligations, and submit accurate information within the specified deadlines.
+For more information, please visit: www.tax.gov.ae
+#FTA #Go_Digital
+ديسمبر 22, 2026
+الفوترة الإلكترونية خطوة نحو مستقبل رقمي أكثر كفاءة، تسهم في تبسيط الإجراءات وتقليل الاعتماد على الورق.استعد لتجربة فوترة أكثر سهولة ومرونة.
+للمزيد من المعلومات، يرجى زيارة:tax.gov.ae
+#الهيئة_الاتحادية_للضرائب #الإمارات
+E-invoicing is a step towards a more efficient digital future, helping simplify processes and reduce paperwork. Get ready for an easier, more seamless invoicing experience.
+For more information, please visit: tax.gov.ae
+#FTA #UAE #E_invoicing
+ديسمبر 22, 2026
+يمكن للمواطنين الاستفادة من خدمة استرداد ضريبة القيمة المضافة عن بناء مساكنهم الجديدة عبر القنوات الرقمية المتاحة. اطّلع على الأوقات المتوقعة لتقديم الطلب ومعالجته.
+للمزيد من المعلومات، يرجى زيارة: www.tax.gov.ae
+#االهيئة_الاتحادية_للضرائب #ضرائب_الإمارات #خدماتي_رقمية
+UAE Nationals can use the available digital channels to claim a VAT refund on the construction of their new residences. Learn more about the expected timeframes for submitting and processing your application.
+For more information, please visit: www.tax.gov.ae
+#FTA #Go_Digital
 ديسمبر 21, 2026
 تعرّف على الأحكام الانتقالية بموجب قانون ضريبة الشركات، وكيفية تطبيقها على الأصول والالتزامات المحتفظ بها قبل الفترة الضريبية الأولى.
 للمزيد من المعلومات، يرجى زيارة:
@@ -226,25 +250,4 @@ status.
 For more information, please visit:
 tax.gov.ae
 #Federal_Tax_Authority #Go_Digital
-ديسمبر 16, 2026
-تتقدم الهيئة الاتحادية للضرائب بأسمى آيات التهاني والتبريكات إلى مملكة البحرين الشقيقة، قيادةً وشعباً، بمناسبة عيدها الوطني، متمنين لها دوام التقدم والازدهار، ولبلدينا الشقيقين مزيداً من التعاون والترابط في ظل ما يجمعهما من علاقات أخوية راسخة.
-#الهيئة_الاتحادية_للضرائب #اليوم_الوطني_البحريني
-The Federal Tax Authority extends its warmest congratulations to the leadership and people of the Kingdom of Bahrain on the occasion of its National Day, wishing the Kingdom continued progress and prosperity, and celebrating the enduring bonds of brotherhood and cooperation between our two nations.
-#Federal_Tax_Authority #FTA #UAE
-ديسمبر 15, 2026
-صوتك يسهم في تطوير الخدمات الحكومية.
-من خلال منصة تواصل 171، يمكنك مشاركة استفساراتك ومقترحاتك وملاحظاتك وشكاواك، ومتابعة حالة طلبك، بما يسهم في تعزيز جودة الخدمات وتجربة المتعاملين.
-#الهيئة_الاتحادية_للضرائب #الإمارات
-Your voice contributes to improving government services.
-Through Tawasul 171, you can submit enquiries, suggestions, feedback and complaints, and follow up on the status of your request, supporting the continuous improvement of service quality and customer experience.
-#Federal_Tax_Authority #UAE
-ديسمبر 14, 2026
-تعرّف على آلية تحديد الفترة الضريبية الأولى للشركات المؤسسة حديثاً بموجب قانون ضريبة الشركات، وفقاً لسنتها المالية الأولى.
-للمزيد من المعلومات، يرجى زيارة:
-tax.gov.ae
-#ضريبة_الشركات #الهيئة_الاتحادية_للضرائب
-Learn how the first Tax Period of newly incorporated companies is determined under the Corporate Tax Law, based on their first Financial Year.
-For more information, please visit:
-tax.gov.ae
-#Corporate_Tax #FTA #Federal_Tax_Authority
 AI -Search

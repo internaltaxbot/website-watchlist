@@ -2,6 +2,20 @@
   {
     "url": "https://zatca.gov.sa/en/Pages/default.aspx",
     "label": "ZATCA (Saudi Arabia)",
+    "time": "2027-01-01T10:24:44.278545+00:00",
+    "type": "changed",
+    "summary": "New content added:\n  + All rights reserved 2027 \u00a9 ZATCA.GOV.SA\n  + 31 Dec 2026 02:04 PM\n\nContent removed:\n  - All rights reserved 2026 \u00a9 ZATCA.GOV.SA\n  - 27 Dec 2026 09:42 AM",
+    "wayback_url": "https://web.archive.org/web/20270101102522/https://zatca.gov.sa/en/Pages/default.aspx",
+    "added_count": 2,
+    "removed_count": 2,
+    "added_preview": [
+      "31 Dec 2026 02:04 PM",
+      "All rights reserved 2027 \u00a9 ZATCA.GOV.SA"
+    ]
+  },
+  {
+    "url": "https://zatca.gov.sa/en/Pages/default.aspx",
+    "label": "ZATCA (Saudi Arabia)",
     "time": "2026-12-28T10:30:41.939453+00:00",
     "type": "changed",
     "summary": "New content added:\n  + 27 Dec 2026 09:42 AM\n\nContent removed:\n  - 21 Dec 2026 10:30 AM",
@@ -2713,19 +2727,6 @@
     "removed_count": 1,
     "added_preview": [
       "14 Aug 2026 10:37 AM"
-    ]
-  },
-  {
-    "url": "https://tax.gov.ae",
-    "label": "FTA (UAE)",
-    "time": "2026-08-14T04:40:26.337904+00:00",
-    "type": "changed",
-    "summary": "New content added:\n  + \u0625\u0646 \u0643\u0646\u062a \u0628\u062d\u0627\u062c\u0629 \u0644\u0627\u0633\u062a\u0634\u0627\u0631\u0629 \u0636\u0631\u064a\u0628\u064a\u0629\u061f\n\nContent removed:\n  - \u0625\u0646 \u0643\u0646\u062a \u0628\u062d\u0627\u062c\u0629 \u0644\u0627\u0633\u062a\u0634\u0627\u0631\u0629 \u0636\u0631\u064a\u0628\u064a\u0629\u060c",
-    "wayback_url": "https://web.archive.org/web/*/https://tax.gov.ae",
-    "added_count": 1,
-    "removed_count": 1,
-    "added_preview": [
-      "\u0625\u0646 \u0643\u0646\u062a \u0628\u062d\u0627\u062c\u0629 \u0644\u0627\u0633\u062a\u0634\u0627\u0631\u0629 \u0636\u0631\u064a\u0628\u064a\u0629\u061f"
     ]
   }
 ]

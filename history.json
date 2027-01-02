@@ -2,6 +2,19 @@
   {
     "url": "https://zatca.gov.sa/en/Pages/default.aspx",
     "label": "ZATCA (Saudi Arabia)",
+    "time": "2027-01-02T09:42:25.377466+00:00",
+    "type": "changed",
+    "summary": "New content added:\n  + 01 Jan 2027 10:15 AM\n\nContent removed:\n  - 31 Dec 2026 02:04 PM",
+    "wayback_url": "https://web.archive.org/web/20270102094259/https://zatca.gov.sa/en/Pages/default.aspx",
+    "added_count": 1,
+    "removed_count": 1,
+    "added_preview": [
+      "01 Jan 2027 10:15 AM"
+    ]
+  },
+  {
+    "url": "https://zatca.gov.sa/en/Pages/default.aspx",
+    "label": "ZATCA (Saudi Arabia)",
     "time": "2027-01-01T10:24:44.278545+00:00",
     "type": "changed",
     "summary": "New content added:\n  + All rights reserved 2027 \u00a9 ZATCA.GOV.SA\n  + 31 Dec 2026 02:04 PM\n\nContent removed:\n  - All rights reserved 2026 \u00a9 ZATCA.GOV.SA\n  - 27 Dec 2026 09:42 AM",
@@ -2715,18 +2728,5 @@
     "added_count": 0,
     "removed_count": 0,
     "added_preview": []
-  },
-  {
-    "url": "https://zatca.gov.sa/en/Pages/default.aspx",
-    "label": "ZATCA (Saudi Arabia)",
-    "time": "2026-08-15T03:28:04.546250+00:00",
-    "type": "changed",
-    "summary": "New content added:\n  + 14 Aug 2026 10:37 AM\n\nContent removed:\n  - 13 Aug 2026 09:58 AM",
-    "wayback_url": "https://web.archive.org/web/20260815032847/https://zatca.gov.sa/en/Pages/default.aspx",
-    "added_count": 1,
-    "removed_count": 1,
-    "added_preview": [
-      "14 Aug 2026 10:37 AM"
-    ]
   }
 ]
